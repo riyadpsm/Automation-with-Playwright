@@ -10,3 +10,6 @@ if (marks >= 80) {
 } else {
   console.log("Grade: F");
 }
+
+const users = ["standard_user", "locked_out_user", "problem_user"];
+console.log(users);
